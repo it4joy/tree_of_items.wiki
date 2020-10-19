@@ -1,0 +1,1 @@
+* I selected an array to store tree of items. It contents objects of items. So I can sort elements of an array by (e.g.) property "ID" (int). An array is ordered collection.
